@@ -73,9 +73,9 @@ window.AIML_CONFIG = {
   threshold: 0.88,       // 低於此值 → 微調
   retrainGap: 0.10,      // 再低這麼多 → 重新訓練
   tickMs: 200,
-  autoDrift: true,
+  autoDrift: true,       // mock：自動週期性產生漂移（展示用）
   // 展示時各階段的長度（秒）。load = 把模型權重與資料集載入 GPU 記憶體；finetune / retrain = 實際訓練。
-  stageSeconds: { trigger: 3, load: 10, finetune: 40, retrain: 90, evaluate: 20, registry: 5, deploy: 15, observe: 20 },       // mock：自動週期性產生漂移（展示用）
+  stageSeconds: { trigger: 3, load: 10, finetune: 40, retrain: 90, evaluate: 20, registry: 5, deploy: 15, observe: 20 },
 
   /*
    * 指標定義格式（基本指標、用例預設指標、使用者自訂指標共用）：
